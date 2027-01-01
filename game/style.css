@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #07141d; height: 100%; }
+body { display: grid; place-items: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#stage { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+#sheet { width: 100%; height: 100%; display: block; background: #0b2233; cursor: crosshair; }
+#fallback { position: absolute; left: 16px; bottom: 10px; color: #9fd8e8; font-size: 13px; opacity: 0; pointer-events: none; }
